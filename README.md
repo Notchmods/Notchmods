@@ -1,28 +1,21 @@
-## Profile of Collin Teo
+# 💫 About Me:
+- 🔭 University of Melbourne Computing Software System student<br>- 🌱 I’m currently studying Computer Science in the University of Melbourne<br>- 💬 Thinking of things is the first step to execution.<br>- 📫 How to reach me: ACRUAUS@gmail.com<br>- ⚡ Fun fact: There was a phase in my programming life where I've built the most whackiest project, my GitHub page has some of them.
 
-**Digital builder(Programmer| Mobile and Game Developer)**
 
-- 🔭 I’m currently working on a game studio called ACRU(Abstract Cultural Research Unit)
-- 🌱 I’m currently studying Computer Science in the University of Melbourne
-- 💬 Thinking of things is the first step to execution.
-- 📫 How to reach me: ACRUAUS@gmail.com
-- ⚡ Fun fact: There was a phase in my programming life where I've built the most whackiest project, my GitHub page has some of them.
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@Notchmods) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@notchmods) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@@notchmods) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Notchmods) 
 
-<p align="left">
-  <a href="https://www.youtube.com/channel/UCQrrS4zCC4zXeQenoSi6uXA">
-    <img title="Notchmods" src="https://custom-icon-badges.demolab.com/badge/@Notchmods-red.svg?logo=slyyoutube&logoColor=white"/>
-  </a>
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Notchmods&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Notchmods&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Notchmods&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=Notchmods&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://visitcount.itsvg.in/api?id=Notchmods&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🖥️ Languages that I can code in:
-
-<img align="left" alt="Csharp" width="30px" style="padding-right:10px;" src="https://i.redd.it/free-c-logos-to-use-in-your-projects-tutorials-guides-blog-v0-iajmv3o3jmea1.png?width=512&format=png&auto=webp&s=ad648c20ffb3982490a408ccf7a913f7399f2af6" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1869px-Python-logo-notext.svg.png" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://upload.wikimedia.org/wikipedia/en/thumb/3/30/Java_programming_language_logo.svg/1200px-Java_programming_language_logo.svg.png" />
-<img align="left" alt="C" width="30px" style="padding-right:10px;" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1853px-C_Programming_Language.svg.png" />
-<img align="left" alt="MATLAB" width="30px" style="padding-right:10px;" src="https://i.pinimg.com/736x/49/5e/b2/495eb202028e863116b523e83ba0f61a.jpg" />
-
-
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
