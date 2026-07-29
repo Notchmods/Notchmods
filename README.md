@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🔭 University of Melbourne Computing Software System student<br>- 🌱 I’m currently studying Computer Science in the University of Melbourne<br>- 💬 Thinking of things is the first step to execution.<br>- 📫 How to reach me: ACRUAUS@gmail.com<br>- ⚡ Fun fact: There was a phase in my programming life where I've built the most whackiest project, my GitHub page has some of them.
+- 🔭 University of Melbourne Computing Software System student<br>- 🌱 I’m currently studying Computer Science in the University of Melbourne<br>- 💬 Thinking of things is the first step to execution.<br>- 📫 How to reach me: Collinteoprofessional@gmail.com<br>- ⚡ Fun fact: There was a phase in my programming life where I've built the most whackiest project, my GitHub page has some of them.
 
 
 ## 🌐 Socials:
