@@ -6,7 +6,7 @@
 ![](docs/preview/api/most-commit-language.svg)
 ![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Notchmods&theme=github_dark)
 
-![Top languages in commits](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Notchhod&theme=github_dark)
+![Top languages in commits](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Notchmods&theme=github_dark)
 
    
 ## 📞 Contact
